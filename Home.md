@@ -12,7 +12,7 @@ Source: <https://www.belbin.com/about/belbin-team-roles>.
 
 
 | Name| Preferred Roles| Manageable Roles | Least Preferred Roles |
-| --- | ----------- |
+| --- | ----------- | ----------- | ----------- |
 | Marc-Andre Haley| CO,CF,RI | IMP,PL,SH | ME,TW,SP |
 | Meilin Lyu| ME,IMP,TW |  SP,CF,RI | PL,SH,CO |
 | Rahul Singh Bains| SH,RI,TW | CO,IMP,SP | PL,ME,CF |
