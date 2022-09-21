@@ -30,45 +30,29 @@ Tends to be highly creative and good at solving problems in unconventional ways.
 
 1.  Marc-Andre Haley(Manageable)
 
-2.  Meilin Lyu (Least)
+2.  Simiao Zheng(Manageable)
 
-3.  Rahul Singh Bain (Least)
-
-4.  Simiao Zheng(Manageable)
-
-5.  Andrew Li(Least)
-
-6.  Aryan Malik(Manageable)
+3.  Aryan Malik(Manageable)
 
 #### ME (Monitor Evaluator)
 
 Provides a logical eye, making impartial judgements where required and weighs up the team's options in a dispassionate way.
 
-1.  Marc-Andre Haley(Least)
-
-2.  Meilin Lyu (Preferred)
-
-3.  Rahul Singh Bain (Least)
-
-4.  Simiao Zheng(Least)
-
-5.  Aryan Malik(Least)
+1.  Meilin Lyu (Preferred)
 
 #### SP (Specialist)
 
 Brings in-depth knowledge of a key area to the team.
 
-1.  Marc-Andre Haley(Least)
+1.  Meilin Lyu (Manageable)
 
-2.  Meilin Lyu (Manageable)
+2.  Rahul Singh Bain (Manageable)
 
-3.  Rahul Singh Bain (Manageable)
+3.  Simiao Zheng(Manageable)
 
-4.  Simiao Zheng(Manageable)
+4.  Andrew Li(Preferred)
 
-5.  Andrew Li(Preferred)
-
-6.  Aryan Malik(Preferred)
+5.  Aryan Malik(Preferred)
 
 ### Action Roles
 
@@ -78,15 +62,9 @@ Provides the necessary drive to ensure that the team keeps moving and does not l
 
 1.  Marc-Andre Haley(Manageable)
 
-2.  Meilin Lyu (Least)
+2.  Rahul Singh Bain (Preferred)
 
-3.  Rahul Singh Bain (Preferred)
-
-4.  Simiao Zheng(Least)
-
-5.  Andrew Li(Manageable)
-
-6.  Aryan Malik(Least)
+3.  Andrew Li(Manageable)
 
 #### IMP (Implementer)
 
@@ -112,13 +90,7 @@ Most effectively used at the end of tasks to polish and scrutinize the work for 
 
 2.  Meilin Lyu (Manageable)
 
-3.  Rahul Singh Bain (Least)
-
-4.  Simiao Zheng(Preferred)
-
-5.  Andrew Li(Least)
-
-6.  Aryan Malik(Least)
+3.  Simiao Zheng(Preferred)
 
 ### People Roles
 
@@ -132,16 +104,34 @@ Uses their inquisitive nature to find ideas to bring back to the team.
 
 3.  Rahul Singh Bain (Preferred)
 
-4.  Simiao Zheng(Least)
+4.  Andrew Li(Preferred)
 
-5.  Andrew Li(Preferred)
-
-6.  Aryan Malik(Manageable)
+5.  Aryan Malik(Manageable)
 
 #### TW (Teamworker)
 
 Helps the team to gel, using their versatility to identify the work required and complete it on behalf of the team.
 
-1.  Marc-Andre Haley(Least)
+1.  Meilin Lyu (Preferred)
 
-2.  Meilin Lyu (Preferred)
+2.  Rahul Singh Bain (Preferred)
+
+3.  Simiao Zheng(Preferred)
+
+4.  Andrew Li(Manageable)
+
+5.  Aryan Malik(Preferred)
+
+#### CO (Co-ordinator)
+
+Needed to focus on the team's objectives, draw out team members and delegate work appropriately.
+
+1.  Marc-Andre Haley(Preferred)
+
+2.  Rahul Singh Bain (Manageable)
+
+3.  Simiao Zheng(Manageable)
+
+4.  Andrew Li(Manageable)
+
+5.  Aryan Malik(Preferred)
