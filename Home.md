@@ -10,7 +10,7 @@ Belbin Roles
 
 Source: <https://www.belbin.com/about/belbin-team-roles>.
 
-```
+
 | Name| Preferred Roles| Manageable Roles | Least Preferred Roles |
 | --- | ----------- |
 | Marc-Andre Haley| CO,CF,RI | IMP,PL,SH | ME,TW,SP |
@@ -20,7 +20,7 @@ Source: <https://www.belbin.com/about/belbin-team-roles>.
 | Andrew Li | IMP,RI,SP | CO,TW,SH | CO,CF,PL |
 | Aryan Malik | CO,TW,SP | IMP,RI,PL | SH,ME,CF |
 
-```
+
 
 Thinking Roles
 
